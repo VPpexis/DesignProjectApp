@@ -14,7 +14,7 @@ This fork preserves the original application source from [ckdirecto/DesignProjec
 | Cloud integration | Firebase Authentication and Realtime Database; Cloud Firestore is also declared as a dependency |
 | Hardware companion | ATmega328P, ESP8266 / NodeMCU, EAN-8 barcode scanner, 20×4 LCD, and operation buttons |
 | System operations | View plant information, add items, remove items, and confirm an order for billing |
-| Firmware archive | [VPpexis/plant-shop-firmware](https://github.com/VPpexis/plant-shop-firmware) — separate private repository; access required |
+| Firmware archive | [VPpexis/plant-shop-firmware](https://github.com/VPpexis/plant-shop-firmware) — separate public repository |
 
 The hardware used **ESP8266**, not ESP32. The report recommends ESP32 as a possible future upgrade. The `web/` folder is a Flutter platform scaffold; this repository is primarily the mobile-app source.
 
@@ -112,7 +112,7 @@ BS Computer Engineering, Mapúa University — May 2022
 Design adviser and client: Engr. Analyn N. Yumang
 
 - [Original application repository](https://github.com/ckdirecto/DesignProjectApp)
-- [Firmware archive](https://github.com/VPpexis/plant-shop-firmware) — private; access required
+- [Public firmware archive](https://github.com/VPpexis/plant-shop-firmware)
 
 The original history and team attribution are preserved. No new license is asserted by this README; the archive currently has no license file granting reuse rights.
 
